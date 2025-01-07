@@ -16,8 +16,8 @@ Jotta voit käyttää Visualstudio Codessa virtuaaliympäristöjä tarvitset oik
 Koodilohkolle ei ole valmista painiketta. Koodilohko alkaa kolmella _backtick_-merkillä ja päättyy kolmeen _backtick_ merkkiin. Alkumerkkien perään voi kirjoittaa ohjelmointikielen nimen:
 
 ´´´python
-print('Hippopotamus')
-´´´
+print('Hippopotamus')´´´
+
 | Sarakeotsikko 1 | Sarakeotsikko 2 |
 |---|---|
 Arvo 1 | Arvo 2
