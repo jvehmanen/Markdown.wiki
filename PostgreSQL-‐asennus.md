@@ -13,7 +13,9 @@ pgAdmin4 Installation Directory: D:\postgresql\pgAdmin 4
 Stack Builder Installation Directory: D:\postgresql
 Installation Log: C:\Users\jonna\AppData\Local\Temp\install-postgresql.log```
 
+
 pgAdmin4 scripti
+
 
 ```-- Database: testaus
 
